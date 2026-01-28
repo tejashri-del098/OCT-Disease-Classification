@@ -59,7 +59,5 @@ Preprocessing techniques such as image resizing, normalization, augmentation, se
 - 👨‍💻 Chitransh Soral (23BAI10312)
 
 
-## 📞 Contact
-For queries, collaborations, or suggestions, please reach out via:
-- 📧 Email: [Gmail](hljaat18@gmail.com)
-- 🔗 GitHub: https://github.com/H-lamba
+
+
